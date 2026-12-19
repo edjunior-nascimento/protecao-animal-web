@@ -14,7 +14,7 @@ export function DoacaoPage() {
 
   return (
     <Container disableGutters sx={{ width: "100%", overflowX: "clip" }}>
-      <Box sx={{ px: "67px", boxSizing: "border-box" }}>
+      <Box sx={{ px: "67px", boxSizing: "border-box", mb: "1400px"}}>
         <Box display="flex" alignItems="center" marginTop={2}>
           <a
             href="/"

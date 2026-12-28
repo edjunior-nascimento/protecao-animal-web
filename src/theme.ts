@@ -4,14 +4,14 @@ const theme = createTheme({
   palette: {
     mode: "dark",
     primary: {
-      main: "#27A8AD",
+      main: "#27A8AD", // Verde para ações principais
       light: "#27A8AD",
-      dark: "#1F8589",
+      dark: "#27A8AD",
     },
     secondary: {
-      main: "#777575",
+      main: "#777575", // Cinza para ações secundárias
       light: "#777575",
-      dark: "#555555",
+      dark: "#777575",
     },
     background: {
       default: "#1e1e1e",
@@ -93,6 +93,7 @@ const theme = createTheme({
       styleOverrides: {
         root: {
           fontFamily: "Arial, sans-serif",
+          color: "#27A8AD",
         },
       },
     },

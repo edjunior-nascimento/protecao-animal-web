@@ -2,7 +2,7 @@
 .history/
 dg
 tash appy
-/legacy/backend-mock/node_modules
+/backend-mock/node_modules
 /node_modules
 /react-app/node_modules
 # testing
